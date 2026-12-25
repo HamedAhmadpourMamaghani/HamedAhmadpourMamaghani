@@ -33,6 +33,11 @@ Daana Pharmaceutical Company | 2022–2025
 - **X:** [Follow on X](https://x.com/hamedmamaghani)
 - **About.me:** [View About.me](https://about.me/hamedahmadpourmamaghani)
 - **Instagram:** [View Instagram](https://www.instagram.com/hamed_ahmadpour_mamaghani/)
+- **Facebook:** [View Facebook]
+(https://facebook.com/HamedAhmadpourMamaghani)
+
+
+
 
 ---## معرفی فارسی
 
