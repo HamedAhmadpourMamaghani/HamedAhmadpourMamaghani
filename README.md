@@ -33,6 +33,7 @@ My academic work focuses on connecting management accounting research with pract
 - **Personal Website:** [Visit Website](https://sites.google.com/view/hamedahmadpourmamaghani)
 - **LinkedIn:** [View LinkedIn Profile](https://www.linkedin.com/in/hamed-ahmadpour-mamaghani-463bb239a/)
 - **Medium:** [Read My Articles](https://medium.com/@HamedAhmadpourMamaghani)
+- **Virgool:** [Read My Persian Articles](https://virgool.ir/@hmamaghani75)
 - **GitHub:** [View GitHub Profile](https://github.com/HamedAhmadpourMamaghani)
 - **X:** [Follow on X](https://x.com/hamedmamaghani)
 - **About.me:** [View About.me](https://about.me/hamedahmadpourmamaghani)
